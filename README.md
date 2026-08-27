@@ -1,10 +1,6 @@
-# 🚙 Jeep Inventory Manager — Simple MERN App
+# Jeep Inventory Manager — Simple MERN App
 
-A minimal MERN stack (MongoDB, Express, React, Node) CRUD app for managing jeeps.
-Each jeep has **four tires** (Front-Left, Front-Right, Rear-Left, Rear-Right), each with
-its own condition — matching the four CRUD operations: **C**reate, **R**ead, **U**pdate, **D**elete.
 
-No Docker included — run everything locally with Node + MongoDB.
 
 ## Folder structure
 
